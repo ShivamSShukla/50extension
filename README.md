@@ -128,6 +128,13 @@ omnisuite-pro/
 
 ---
 
+
+## Branching
+
+- The `main` branch is treated as the canonical complete extension branch and should always include all required source files.
+- See `docs/BRANCHING.md` for branch synchronization policy.
+
+---
 ## Installation
 
 1. Open Chrome → `chrome://extensions/`.
