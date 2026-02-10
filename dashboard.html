@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OmniSuite Pro Dashboard</title>
+  <link rel="stylesheet" href="styles/dashboard.css" />
+</head>
+<body>
+  <header>
+    <h1>OmniSuite Pro Dashboard</h1>
+    <p>Unified control center for 50 premium-extension style capabilities.</p>
+  </header>
+
+  <section>
+    <h2>Settings</h2>
+    <label><input type="checkbox" id="darkMode" /> Enable dark mode heuristics</label>
+    <label>Auto-close tabs after (minutes): <input type="number" id="autoCloseMinutes" min="30" step="30" /></label>
+    <button id="saveSettings">Save Settings</button>
+  </section>
+
+  <section>
+    <h2>Text Expander</h2>
+    <input id="shortcut" placeholder="Shortcut e.g. /br" />
+    <input id="expanded" placeholder="Expanded text" />
+    <button id="saveExpander">Save Expander</button>
+  </section>
+
+  <section>
+    <h2>Sessions</h2>
+    <button id="refreshSessions">Refresh Saved Sessions</button>
+    <ul id="sessionsList"></ul>
+  </section>
+
+  <section>
+    <h2>History Analytics</h2>
+    <button id="loadAnalytics">Load Revisit Predictions</button>
+    <pre id="analytics"></pre>
+  </section>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>

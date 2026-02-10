@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "OmniSuite Pro",
+  "description": "A modular all-in-one productivity, research, developer, privacy, and shopping toolkit for Chrome.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "OmniSuite Pro",
+    "default_popup": "popup.html"
+  },
+  "options_page": "dashboard.html",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "tabGroups",
+    "sessions",
+    "history",
+    "alarms",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://mail.google.com/*"
+  ],
+  "commands": {
+    "open-command-palette": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+K"
+      },
+      "description": "Open OmniSuite Pro command palette"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "contentScript.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://mail.google.com/*"
+      ],
+      "js": [
+        "gmailEnhancer.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
