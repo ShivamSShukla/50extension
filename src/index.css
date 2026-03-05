@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-body bg-gradient-to-br from-[#fff7fb] via-[#fffef9] to-[#f4f2ff] text-slate-700;
+}
